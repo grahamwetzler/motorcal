@@ -279,7 +279,7 @@ events:
         start: '2026-09-06T18:30:00+00:00'
         duration: 180m
         status: CONFIRMED
-  # 2027 calendar per https://www.indycar.com/Schedule (17 rounds); race dates set, tune-in times TBD.
+  # 2027 calendar per https://www.indycar.com/Schedule (18 rounds); race dates set, tune-in times TBD.
   - name: Grand Prix of St. Petersburg
     url: https://www.indycar.com/Schedule/2027/St-Petersburg
     location: Streets of St. Petersburg, United States
@@ -290,7 +290,7 @@ events:
         date: '2027-03-07'
         tbc: true
         status: CONFIRMED
-        note: Round 1 of 17. Fox, FOX One
+        note: Round 1 of 18. Fox, FOX One
   - name: Phoenix
     url: https://www.indycar.com/Schedule/2027/Phoenix
     location: Phoenix Raceway, United States
@@ -301,7 +301,7 @@ events:
         date: '2027-03-13'
         tbc: true
         status: CONFIRMED
-        note: Round 2 of 17. Fox, FOX One
+        note: Round 2 of 18. Fox, FOX One
   - name: Grand Prix of Arlington
     url: https://www.indycar.com/Schedule/2027/Arlington
     location: Streets of Arlington, United States
@@ -312,7 +312,7 @@ events:
         date: '2027-03-21'
         tbc: true
         status: CONFIRMED
-        note: Round 3 of 17. Fox, FOX One
+        note: Round 3 of 18. Fox, FOX One
   - name: Barber
     url: https://www.indycar.com/Schedule/2027/Barber
     location: Barber Motorsports Park, United States
@@ -323,7 +323,7 @@ events:
         date: '2027-04-04'
         tbc: true
         status: CONFIRMED
-        note: Round 4 of 17. Fox, FOX One
+        note: Round 4 of 18. Fox, FOX One
   - name: Grand Prix of Long Beach
     url: https://www.indycar.com/Schedule/2027/Long-Beach
     location: Streets of Long Beach, United States
@@ -334,110 +334,121 @@ events:
         date: '2027-04-18'
         tbc: true
         status: CONFIRMED
-        note: Round 5 of 17. Fox, FOX One
+        note: Round 5 of 18. Fox, FOX One
+  - name: Kansas Speedway
+    url: https://www.indycar.com/Schedule/2027/Kansas
+    location: Kansas Speedway, United States
+    round: 6
+    sessions:
+      - uid: indycar-2027-kansas-race
+        type: race
+        date: '2027-05-08'
+        tbc: true
+        status: CONFIRMED
+        note: Round 6 of 18. Fox, FOX One
   - name: Indianapolis Road Course
     url: https://www.indycar.com/Schedule/2027/Indianapolis
     location: Indianapolis Motor Speedway Road Course, United States
-    round: 6
+    round: 7
     sessions:
       - uid: indycar-2027-indianapolis-road-course-race
         type: race
         date: '2027-05-15'
         tbc: true
         status: CONFIRMED
-        note: Round 6 of 17. Fox, FOX One
+        note: Round 7 of 18. Fox, FOX One
   - name: 111th Running of the Indianapolis 500
     url: https://www.indycar.com/Schedule/2027/Indianapolis-500
     location: Indianapolis Motor Speedway, United States
-    round: 7
+    round: 8
     sessions:
       - uid: indycar-2027-indianapolis-500-race
         type: race
         date: '2027-05-30'
         tbc: true
         status: CONFIRMED
-        note: Round 7 of 17. Fox, FOX One
+        note: Round 8 of 18. Fox, FOX One
   - name: Detroit Grand Prix
     url: https://www.indycar.com/Schedule/2027/Detroit
     location: Streets of Detroit, United States
-    round: 8
+    round: 9
     sessions:
       - uid: indycar-2027-detroit-race
         type: race
         date: '2027-06-06'
         tbc: true
         status: CONFIRMED
-        note: Round 8 of 17. Fox, FOX One
+        note: Round 9 of 18. Fox, FOX One
   - name: World Wide Technology Raceway
     url: https://www.indycar.com/Schedule/2027/WWTR
     location: World Wide Technology Raceway, United States
-    round: 9
+    round: 10
     sessions:
       - uid: indycar-2027-wwtr-race
         type: race
         date: '2027-06-13'
         tbc: true
         status: CONFIRMED
-        note: Round 9 of 17. Fox, FOX One
+        note: Round 10 of 18. Fox, FOX One
   - name: Road America
     url: https://www.indycar.com/Schedule/2027/Road-America
     location: Road America, United States
-    round: 10
+    round: 11
     sessions:
       - uid: indycar-2027-road-america-race
         type: race
         date: '2027-06-27'
         tbc: true
         status: CONFIRMED
-        note: Round 10 of 17. Fox, FOX One
+        note: Round 11 of 18. Fox, FOX One
   - name: Mid-Ohio
     url: https://www.indycar.com/Schedule/2027/Mid-Ohio
     location: Mid-Ohio Sports Car Course, United States
-    round: 11
+    round: 12
     sessions:
       - uid: indycar-2027-mid-ohio-race
         type: race
         date: '2027-07-04'
         tbc: true
         status: CONFIRMED
-        note: Round 11 of 17. Fox, FOX One
+        note: Round 12 of 18. Fox, FOX One
   - name: Barcelona
     url: https://www.indycar.com/Schedule/2027/Barcelona
     location: Circuit de Barcelona-Catalunya, Spain
-    round: 12
+    round: 13
     sessions:
       - uid: indycar-2027-barcelona-race
         type: race
         date: '2027-07-18'
         tbc: true
         status: CONFIRMED
-        note: Round 12 of 17. Fox, FOX One
+        note: Round 13 of 18. Fox, FOX One
   - name: Grand Prix of Portland
     url: https://www.indycar.com/Schedule/2027/Portland
     location: Portland International Raceway, United States
-    round: 13
+    round: 14
     sessions:
       - uid: indycar-2027-portland-race
         type: race
         date: '2027-08-01'
         tbc: true
         status: CONFIRMED
-        note: Round 13 of 17. Fox, FOX One
+        note: Round 14 of 18. Fox, FOX One
   - name: Markham
     url: https://www.indycar.com/Schedule/2027/Markham
     location: Streets of Markham, Canada
-    round: 14
+    round: 15
     sessions:
       - uid: indycar-2027-markham-race
         type: race
         date: '2027-08-15'
         tbc: true
         status: CONFIRMED
-        note: Round 14 of 17. Fox, FOX One
+        note: Round 15 of 18. Fox, FOX One
   - name: Milwaukee
     url: https://www.indycar.com/Schedule/2027/Milwaukee-Race1
     location: Milwaukee Mile, United States
-    round: 15
+    round: 16
     sessions:
       - uid: indycar-2027-milwaukee-race-1
         label: 'Race #1'
@@ -445,23 +456,23 @@ events:
         date: '2027-08-28'
         tbc: true
         status: CONFIRMED
-        note: Round 15 of 17. Fox, FOX One
+        note: Round 16 of 18. Fox, FOX One
       - uid: indycar-2027-milwaukee-race-2
         label: 'Race #2'
         type: race
         date: '2027-08-29'
         tbc: true
         status: CONFIRMED
-        note: Round 16 of 17. Fox, FOX One
-        round: 16
+        note: Round 17 of 18. Fox, FOX One
+        round: 17
   - name: Grand Prix of Monterey
     url: https://www.indycar.com/Schedule/2027/Laguna-Seca
     location: WeatherTech Raceway Laguna Seca, United States
-    round: 17
+    round: 18
     sessions:
       - uid: indycar-2027-monterey-race
         type: race
         date: '2027-09-05'
         tbc: true
         status: CONFIRMED
-        note: Round 17 of 17. Fox, FOX One
+        note: Round 18 of 18. Fox, FOX One
