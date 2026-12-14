@@ -1,5 +1,5 @@
 name: IMSA
-schedule_url: https://www.imsa.com/weathertech/weathertech-2026-schedule/
+schedule_url: https://www.imsa.com/2027/schedule?series=imsa-weathertech-sportscar-championship
 durations:
   race: 160m
 alerts:
@@ -203,3 +203,147 @@ events:
         duration: 600m
         status: CONFIRMED
         note: Green flag start+10m per Sportscar365/RacingSportsCars.com. NBC noon-3pm ET, then NBCSN. Round 11 of 11 (season finale).
+  # 2027 WeatherTech championship race dates and Daytona race-week sessions.
+  # https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/
+  - name: Rolex 24 At Daytona
+    url: https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule
+    location: Daytona International Speedway, United States
+    round: 1
+    sessions:
+      - uid: imsa-2027-daytona-practice-1
+        label: Practice 1
+        type: practice
+        start: '2027-01-28T14:55:00+00:00'
+        duration: 90m
+        status: CONFIRMED
+      - uid: imsa-2027-daytona-qualifying
+        label: Qualifying
+        type: qualifying
+        start: '2027-01-28T19:10:00+00:00'
+        duration: 75m
+        status: CONFIRMED
+        note: Combined qualifying window for all four classes.
+      - uid: imsa-2027-daytona-practice-2
+        label: Practice 2 (Night Practice)
+        type: practice
+        start: '2027-01-28T23:15:00+00:00'
+        duration: 90m
+        status: CONFIRMED
+      - uid: imsa-2027-daytona-practice-3
+        label: Practice 3
+        type: practice
+        start: '2027-01-29T16:05:00+00:00'
+        duration: 75m
+        status: CONFIRMED
+        note: First 15 minutes are for Bronze drivers only.
+      - uid: imsa-2027-daytona-race
+        type: race
+        start: '2027-01-30T18:40:00+00:00'
+        duration: 24h
+        status: CONFIRMED
+  - name: Mobil 1 Twelve Hours of Sebring
+    url: https://www.imsa.com/events/2027-sebring-international-raceway?series=weathertech&tab=schedule
+    location: Sebring International Raceway, United States
+    round: 2
+    sessions:
+      - uid: imsa-2027-sebring-race
+        type: race
+        date: '2027-03-20'
+        tbc: true
+        duration: 12h
+        status: CONFIRMED
+  - name: Acura Grand Prix of Long Beach
+    url: https://www.imsa.com/events/2027-long-beach-street-circuit?series=weathertech&tab=schedule
+    location: Long Beach Street Circuit, United States
+    round: 3
+    sessions:
+      - uid: imsa-2027-long-beach-race
+        type: race
+        date: '2027-04-17'
+        tbc: true
+        duration: 100m
+        status: CONFIRMED
+  - name: WeatherTech Raceway Laguna Seca
+    url: https://www.imsa.com/events/2027-weathertech-raceway-laguna-seca?series=weathertech&tab=schedule
+    location: WeatherTech Raceway Laguna Seca, United States
+    round: 4
+    sessions:
+      - uid: imsa-2027-laguna-seca-race
+        type: race
+        date: '2027-05-02'
+        tbc: true
+        status: CONFIRMED
+  - name: Chevrolet Detroit Sports Car Classic
+    url: https://www.imsa.com/events/2027-detroit-street-circuit?series=weathertech&tab=schedule
+    location: Detroit Street Circuit, United States
+    round: 5
+    sessions:
+      - uid: imsa-2027-detroit-race
+        type: race
+        date: '2027-06-05'
+        tbc: true
+        duration: 100m
+        status: CONFIRMED
+  - name: Sahlen's Six Hours of The Glen
+    url: https://www.imsa.com/events/2027-watkins-glen-international?series=weathertech&tab=schedule
+    location: Watkins Glen International, United States
+    round: 6
+    sessions:
+      - uid: imsa-2027-watkins-glen-race
+        type: race
+        date: '2027-06-27'
+        tbc: true
+        duration: 6h
+        status: CONFIRMED
+  - name: Chevrolet Grand Prix
+    url: https://www.imsa.com/events/2027-canadian-tire-motorsport-park?series=weathertech&tab=schedule
+    location: Canadian Tire Motorsport Park, Canada
+    round: 7
+    sessions:
+      - uid: imsa-2027-ctmp-race
+        type: race
+        date: '2027-07-11'
+        tbc: true
+        status: CONFIRMED
+  - name: Motul SportsCar Endurance Grand Prix
+    url: https://www.imsa.com/events/2027-road-america?series=weathertech&tab=schedule
+    location: Road America, United States
+    round: 8
+    sessions:
+      - uid: imsa-2027-road-america-race
+        type: race
+        date: '2027-08-08'
+        tbc: true
+        duration: 6h
+        status: CONFIRMED
+  - name: Michelin GT Challenge at VIR
+    url: https://www.imsa.com/events/2027-virginia-international-raceway?series=weathertech&tab=schedule
+    location: Virginia International Raceway, United States
+    round: 9
+    sessions:
+      - uid: imsa-2027-vir-race
+        type: race
+        date: '2027-08-22'
+        tbc: true
+        status: CONFIRMED
+  - name: TireRack.com Battle on The Bricks
+    url: https://www.imsa.com/events/2027-indianapolis-motor-speedway?series=weathertech&tab=schedule
+    location: Indianapolis Motor Speedway, United States
+    round: 10
+    sessions:
+      - uid: imsa-2027-indianapolis-race
+        type: race
+        date: '2027-09-19'
+        tbc: true
+        status: CONFIRMED
+  - name: Motul Petit Le Mans
+    url: https://www.imsa.com/events/2027-michelin-raceway-road-atlanta?series=weathertech&tab=schedule
+    location: Michelin Raceway Road Atlanta, United States
+    round: 11
+    sessions:
+      - uid: imsa-2027-road-atlanta-race
+        type: race
+        date: '2027-10-09'
+        tbc: true
+        duration: 10h
+        status: CONFIRMED
