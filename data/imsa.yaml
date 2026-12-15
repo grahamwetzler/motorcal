@@ -205,6 +205,20 @@ events:
         note: Green flag start+10m per Sportscar365/RacingSportsCars.com. NBC noon-3pm ET, then NBCSN. Round 11 of 11 (season finale).
   # 2027 WeatherTech championship race dates and Daytona race-week sessions.
   # https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/
+  - name: Roar Before the Rolex 24
+    url: https://daytonainternationalspeedway.com/events/roar-before-the-rolex-24/
+    location: Daytona International Speedway, United States
+    sessions:
+      - uid: imsa-2027-roar-before-the-rolex-24-day-1
+        label: Day 1
+        type: testing
+        date: '2027-01-23'
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-day-2
+        label: Day 2
+        type: testing
+        date: '2027-01-24'
+        status: CONFIRMED
   - name: Rolex 24 At Daytona
     url: https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule
     location: Daytona International Speedway, United States

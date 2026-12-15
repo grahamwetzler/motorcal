@@ -291,6 +291,20 @@ events:
         tbc: true
         status: CONFIRMED
         note: Round 1 of 18. Fox, FOX One
+  - name: Unser INDYCAR Open Test
+    url: https://www.indycar.com/news/2026/08/08-12-early-2027-sked
+    location: Phoenix Raceway, United States
+    sessions:
+      - uid: indycar-2027-phoenix-open-test-day-1
+        label: Day 1
+        type: testing
+        date: '2027-02-23'
+        status: CONFIRMED
+      - uid: indycar-2027-phoenix-open-test-day-2
+        label: Day 2
+        type: testing
+        date: '2027-02-24'
+        status: CONFIRMED
   - name: Phoenix
     url: https://www.indycar.com/Schedule/2027/Phoenix
     location: Phoenix Raceway, United States
@@ -346,6 +360,20 @@ events:
         tbc: true
         status: CONFIRMED
         note: Round 6 of 18. Fox, FOX One
+  - name: Indianapolis 500 Open Test
+    url: https://www.indycar.com/news/2026/08/08-12-early-2027-sked
+    location: Indianapolis Motor Speedway, United States
+    sessions:
+      - uid: indycar-2027-indianapolis-500-open-test-day-1
+        label: Day 1
+        type: testing
+        date: '2027-05-04'
+        status: CONFIRMED
+      - uid: indycar-2027-indianapolis-500-open-test-day-2
+        label: Day 2
+        type: testing
+        date: '2027-05-05'
+        status: CONFIRMED
   - name: Indianapolis Road Course
     url: https://www.indycar.com/Schedule/2027/Indianapolis
     location: Indianapolis Motor Speedway Road Course, United States
