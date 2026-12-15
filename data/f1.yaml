@@ -662,6 +662,30 @@ events:
         status: CONFIRMED
   # 2027 starts from the FIA timetable (venue-local times converted to UTC):
   # https://www.fia.com/events/fia-formula-one-world-championship/season-2027/2027-fia-formula-1-start-times
+  - name: Pre-Season Testing
+    url: https://www.formula1.com/en/racing/2027/pre-season-testing
+    location: Bahrain International Circuit, Bahrain
+    sessions:
+      - uid: f1-2027-pre-season-testing-day-1
+        label: Day 1
+        type: testing
+        date: '2027-02-24'
+        status: CONFIRMED
+      - uid: f1-2027-pre-season-testing-day-2
+        label: Day 2
+        type: testing
+        date: '2027-02-25'
+        status: CONFIRMED
+      - uid: f1-2027-pre-season-testing-day-3
+        label: Day 3
+        type: testing
+        date: '2027-02-26'
+        status: CONFIRMED
+      - uid: f1-2027-pre-season-testing-day-4
+        label: Day 4
+        type: testing
+        date: '2027-02-27'
+        status: CONFIRMED
   - name: Bahrain Grand Prix
     url: https://www.formula1.com/en/racing/2027/bahrain
     location: Bahrain International Circuit, Bahrain

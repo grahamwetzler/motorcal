@@ -205,6 +205,48 @@ events:
         note: Green flag start+10m per Sportscar365/RacingSportsCars.com. NBC noon-3pm ET, then NBCSN. Round 11 of 11 (season finale).
   # 2027 WeatherTech championship race dates and Daytona race-week sessions.
   # https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/
+  # Roar: six one-hour WeatherTech test sessions per IMSA's provisional schedule (2026-11-18):
+  # Sat 09:55/14:40/18:15, Sun 10:20/14:30/15:30 ET.
+  - name: Roar Before the Rolex 24
+    url: https://daytonainternationalspeedway.com/events/roar-before-the-rolex-24/
+    location: Daytona International Speedway, United States
+    sessions:
+      - uid: imsa-2027-roar-before-the-rolex-24-session-1
+        label: Session 1
+        type: testing
+        start: '2027-01-23T14:55:00+00:00'
+        duration: 60m
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-session-2
+        label: Session 2
+        type: testing
+        start: '2027-01-23T19:40:00+00:00'
+        duration: 60m
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-session-3
+        label: Session 3
+        type: testing
+        start: '2027-01-23T23:15:00+00:00'
+        duration: 60m
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-session-4
+        label: Session 4
+        type: testing
+        start: '2027-01-24T15:20:00+00:00'
+        duration: 60m
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-session-5
+        label: Session 5
+        type: testing
+        start: '2027-01-24T19:30:00+00:00'
+        duration: 60m
+        status: CONFIRMED
+      - uid: imsa-2027-roar-before-the-rolex-24-session-6
+        label: Session 6
+        type: testing
+        start: '2027-01-24T20:30:00+00:00'
+        duration: 60m
+        status: CONFIRMED
   - name: Rolex 24 At Daytona
     url: https://www.imsa.com/events/2027-rolex-24-at-daytona?series=weathertech&tab=schedule
     location: Daytona International Speedway, United States

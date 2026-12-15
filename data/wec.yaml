@@ -373,7 +373,22 @@ events:
         duration: 360m
         status: CONFIRMED
   # 2027 calendar announced 2026-06-12: https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598
-  # Round dates and per-day session names are posted on each round's page; exact times are still TBC.
+  # Round dates and per-day session names are posted on each round's page. Race start times are published (shown in track time,
+  # stored here in UTC); every other session is still TBC.
+  - name: Prologue
+    url: https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598
+    location: Lusail International Circuit, Qatar
+    sessions:
+      - uid: wec-2027-prologue-day-1
+        label: Day 1
+        type: testing
+        date: '2027-03-21'
+        status: CONFIRMED
+      - uid: wec-2027-prologue-day-2
+        label: Day 2
+        type: testing
+        date: '2027-03-22'
+        status: CONFIRMED
   - name: Qatar 1812km
     url: https://www.fiawec.com/en/race/qatar-1812km-2027
     location: Lusail International Circuit, Qatar
@@ -423,8 +438,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-qatar-1812km-race
         type: race
-        date: '2027-03-27'
-        tbc: true
+        start: '2027-03-27T10:00:00+00:00'
         duration: 600m
         status: CONFIRMED
         note: Round 1 of 9
@@ -477,8 +491,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-6-hours-of-imola-race
         type: race
-        date: '2027-04-11'
-        tbc: true
+        start: '2027-04-11T11:00:00+00:00'
         status: CONFIRMED
         note: Round 2 of 9
   - name: 6 Hours of Silverstone
@@ -530,8 +543,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-6-hours-of-silverstone-race
         type: race
-        date: '2027-04-25'
-        tbc: true
+        start: '2027-04-25T11:30:00+00:00'
         status: CONFIRMED
         note: Round 3 of 9
   - name: 6 Hours of Spa Francorchamps
@@ -583,8 +595,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-6-hours-of-spa-francorchamps-race
         type: race
-        date: '2027-05-15'
-        tbc: true
+        start: '2027-05-15T12:00:00+00:00'
         status: CONFIRMED
         note: Round 4 of 9
   - name: 24 Hours of Le Mans
@@ -660,8 +671,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-24-hours-of-le-mans-race
         type: race
-        date: '2027-06-12'
-        tbc: true
+        start: '2027-06-12T14:00:00+00:00'
         duration: 1440m
         status: CONFIRMED
         note: Round 5 of 9
@@ -714,8 +724,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-6-hours-of-s-o-paulo-race
         type: race
-        date: '2027-07-11'
-        tbc: true
+        start: '2027-07-11T14:30:00+00:00'
         status: CONFIRMED
         note: Round 6 of 9
   - name: Lone Star Le Mans
@@ -767,8 +776,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-lone-star-le-mans-race
         type: race
-        date: '2027-09-12'
-        tbc: true
+        start: '2027-09-12T18:00:00+00:00'
         status: CONFIRMED
         note: Round 7 of 9
   - name: 6 Hours of Fuji
@@ -820,8 +828,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-6-hours-of-fuji-race
         type: race
-        date: '2027-09-26'
-        tbc: true
+        start: '2027-09-26T02:00:00+00:00'
         status: CONFIRMED
         note: Round 8 of 9
   - name: 8 Hours of Bahrain
@@ -873,8 +880,7 @@ events:
         status: CONFIRMED
       - uid: wec-2027-8-hours-of-bahrain-race
         type: race
-        date: '2027-11-06'
-        tbc: true
+        start: '2027-11-06T11:00:00+00:00'
         duration: 480m
         status: CONFIRMED
         note: Round 9 of 9
