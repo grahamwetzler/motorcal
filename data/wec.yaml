@@ -666,8 +666,8 @@ events:
       - uid: wec-2027-24-hours-of-le-mans-warm-up
         label: Warm-up
         type: warmup
-        date: '2027-06-12'
-        tbc: true
+        start: '2027-06-12T10:00:00+00:00'
+        duration: 15m
         status: CONFIRMED
       - uid: wec-2027-24-hours-of-le-mans-race
         type: race
