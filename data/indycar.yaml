@@ -279,7 +279,7 @@ events:
         start: '2026-09-06T18:30:00+00:00'
         duration: 180m
         status: CONFIRMED
-  # 2027 calendar per https://www.indycar.com/Schedule (18 rounds); race dates set, tune-in times TBD.
+  # 2027 calendar per https://www.indycar.com/Schedule (18 rounds); race broadcast start times per https://www.indycar.com/news/2026/12/12-15-nics-broadcast-times (2026-12-15).
   - name: Grand Prix of St. Petersburg
     url: https://www.indycar.com/Schedule/2027/St-Petersburg
     location: Streets of St. Petersburg, United States
@@ -287,8 +287,7 @@ events:
     sessions:
       - uid: indycar-2027-st-petersburg-race
         type: race
-        date: '2027-03-07'
-        tbc: true
+        start: '2027-03-07T17:00:00+00:00'
         status: CONFIRMED
         note: Round 1 of 18. Fox, FOX One
   - name: Unser INDYCAR Open Test
@@ -312,8 +311,8 @@ events:
     sessions:
       - uid: indycar-2027-phoenix-race
         type: race
-        date: '2027-03-13'
-        tbc: true
+        start: '2027-03-14T02:00:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 2 of 18. Fox, FOX One
   - name: Grand Prix of Arlington
@@ -323,10 +322,9 @@ events:
     sessions:
       - uid: indycar-2027-arlington-race
         type: race
-        date: '2027-03-21'
-        tbc: true
+        start: '2027-03-21T16:30:00+00:00'
         status: CONFIRMED
-        note: Round 3 of 18. Fox, FOX One
+        note: Round 3 of 18. Fox, FOX One. Coverage opens with a 30-minute prerace show.
   - name: Barber
     url: https://www.indycar.com/Schedule/2027/Barber
     location: Barber Motorsports Park, United States
@@ -334,8 +332,7 @@ events:
     sessions:
       - uid: indycar-2027-barber-race
         type: race
-        date: '2027-04-04'
-        tbc: true
+        start: '2027-04-04T17:00:00+00:00'
         status: CONFIRMED
         note: Round 4 of 18. Fox, FOX One
   - name: Grand Prix of Long Beach
@@ -345,8 +342,7 @@ events:
     sessions:
       - uid: indycar-2027-long-beach-race
         type: race
-        date: '2027-04-18'
-        tbc: true
+        start: '2027-04-18T21:30:00+00:00'
         status: CONFIRMED
         note: Round 5 of 18. Fox, FOX One
   - name: Kansas Speedway
@@ -356,8 +352,8 @@ events:
     sessions:
       - uid: indycar-2027-kansas-race
         type: race
-        date: '2027-05-08'
-        tbc: true
+        start: '2027-05-08T19:00:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 6 of 18. Fox, FOX One
   - name: Indianapolis 500 Open Test
@@ -381,8 +377,7 @@ events:
     sessions:
       - uid: indycar-2027-indianapolis-road-course-race
         type: race
-        date: '2027-05-15'
-        tbc: true
+        start: '2027-05-15T18:00:00+00:00'
         status: CONFIRMED
         note: Round 7 of 18. Fox, FOX One
   - name: 111th Running of the Indianapolis 500
@@ -390,12 +385,33 @@ events:
     location: Indianapolis Motor Speedway, United States
     round: 8
     sessions:
+      - uid: indycar-2027-indianapolis-500-qualifying-day-1
+        label: Qualifying Day 1
+        type: qualifying
+        start: '2027-05-22T20:00:00+00:00'
+        duration: 120m
+        status: CONFIRMED
+        note: FOX, FOX One
+      - uid: indycar-2027-indianapolis-500-qualifying-day-2
+        label: Qualifying Day 2
+        type: qualifying
+        start: '2027-05-23T20:00:00+00:00'
+        duration: 120m
+        status: CONFIRMED
+        note: FOX, FOX One
+      - uid: indycar-2027-indianapolis-500-carb-day
+        label: Carb Day
+        type: practice
+        start: '2027-05-28T18:00:00+00:00'
+        duration: 120m
+        status: CONFIRMED
+        note: FOX, FOX One
       - uid: indycar-2027-indianapolis-500-race
         type: race
-        date: '2027-05-30'
-        tbc: true
+        start: '2027-05-30T14:00:00+00:00'
+        duration: 360m
         status: CONFIRMED
-        note: Round 8 of 18. Fox, FOX One
+        note: Round 8 of 18. Fox, FOX One. Coverage opens with an extended prerace show at 10am ET.
   - name: Detroit Grand Prix
     url: https://www.indycar.com/Schedule/2027/Detroit
     location: Streets of Detroit, United States
@@ -403,8 +419,7 @@ events:
     sessions:
       - uid: indycar-2027-detroit-race
         type: race
-        date: '2027-06-06'
-        tbc: true
+        start: '2027-06-06T16:30:00+00:00'
         status: CONFIRMED
         note: Round 9 of 18. Fox, FOX One
   - name: World Wide Technology Raceway
@@ -414,8 +429,8 @@ events:
     sessions:
       - uid: indycar-2027-wwtr-race
         type: race
-        date: '2027-06-13'
-        tbc: true
+        start: '2027-06-14T00:00:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 10 of 18. Fox, FOX One
   - name: Road America
@@ -425,8 +440,7 @@ events:
     sessions:
       - uid: indycar-2027-road-america-race
         type: race
-        date: '2027-06-27'
-        tbc: true
+        start: '2027-06-27T18:00:00+00:00'
         status: CONFIRMED
         note: Round 11 of 18. Fox, FOX One
   - name: Mid-Ohio
@@ -436,8 +450,7 @@ events:
     sessions:
       - uid: indycar-2027-mid-ohio-race
         type: race
-        date: '2027-07-04'
-        tbc: true
+        start: '2027-07-04T17:00:00+00:00'
         status: CONFIRMED
         note: Round 12 of 18. Fox, FOX One
   - name: Barcelona
@@ -447,10 +460,10 @@ events:
     sessions:
       - uid: indycar-2027-barcelona-race
         type: race
-        date: '2027-07-18'
-        tbc: true
+        start: '2027-07-18T15:00:00+00:00'
+        duration: 180m
         status: CONFIRMED
-        note: Round 13 of 18. Fox, FOX One
+        note: Round 13 of 18. Fox, FOX One. Coverage opens with an hourlong prerace show.
   - name: Grand Prix of Portland
     url: https://www.indycar.com/Schedule/2027/Portland
     location: Portland International Raceway, United States
@@ -458,8 +471,8 @@ events:
     sessions:
       - uid: indycar-2027-portland-race
         type: race
-        date: '2027-08-01'
-        tbc: true
+        start: '2027-08-01T18:30:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 14 of 18. Fox, FOX One
   - name: Markham
@@ -469,8 +482,8 @@ events:
     sessions:
       - uid: indycar-2027-markham-race
         type: race
-        date: '2027-08-15'
-        tbc: true
+        start: '2027-08-15T16:00:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 15 of 18. Fox, FOX One
   - name: Milwaukee
@@ -481,15 +494,15 @@ events:
       - uid: indycar-2027-milwaukee-race-1
         label: 'Race #1'
         type: race
-        date: '2027-08-28'
-        tbc: true
+        start: '2027-08-28T19:30:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 16 of 18. Fox, FOX One
       - uid: indycar-2027-milwaukee-race-2
         label: 'Race #2'
         type: race
-        date: '2027-08-29'
-        tbc: true
+        start: '2027-08-29T17:00:00+00:00'
+        duration: 150m
         status: CONFIRMED
         note: Round 17 of 18. Fox, FOX One
         round: 17
@@ -500,7 +513,7 @@ events:
     sessions:
       - uid: indycar-2027-monterey-race
         type: race
-        date: '2027-09-05'
-        tbc: true
+        start: '2027-09-05T18:30:00+00:00'
+        duration: 180m
         status: CONFIRMED
-        note: Round 18 of 18. Fox, FOX One
+        note: Round 18 of 18. Fox, FOX One. Coverage opens with a 30-minute prerace show.
