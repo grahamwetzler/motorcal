@@ -280,7 +280,7 @@ events:
         duration: 180m
         status: CONFIRMED
   # 2027 calendar per https://www.indycar.com/Schedule (18 rounds); race broadcast start times per https://www.indycar.com/news/2026/12/12-15-nics-broadcast-times (2026-12-15).
-  - name: Grand Prix of St. Petersburg
+  - name: Firestone Grand Prix of St. Petersburg
     url: https://www.indycar.com/Schedule/2027/St-Petersburg
     location: Streets of St. Petersburg, United States
     round: 1
@@ -304,7 +304,7 @@ events:
         type: testing
         date: '2027-02-24'
         status: CONFIRMED
-  - name: Phoenix
+  - name: Würth 250
     url: https://www.indycar.com/Schedule/2027/Phoenix
     location: Phoenix Raceway, United States
     round: 2
@@ -315,7 +315,7 @@ events:
         duration: 150m
         status: CONFIRMED
         note: Round 2 of 18. Fox, FOX One
-  - name: Grand Prix of Arlington
+  - name: Java House Grand Prix of Arlington
     url: https://www.indycar.com/Schedule/2027/Arlington
     location: Streets of Arlington, United States
     round: 3
@@ -325,7 +325,7 @@ events:
         start: '2027-03-21T16:30:00+00:00'
         status: CONFIRMED
         note: Round 3 of 18. Fox, FOX One. Coverage opens with a 30-minute prerace show.
-  - name: Barber
+  - name: Children's of Alabama Indy Grand Prix
     url: https://www.indycar.com/Schedule/2027/Barber
     location: Barber Motorsports Park, United States
     round: 4
@@ -335,7 +335,7 @@ events:
         start: '2027-04-04T17:00:00+00:00'
         status: CONFIRMED
         note: Round 4 of 18. Fox, FOX One
-  - name: Grand Prix of Long Beach
+  - name: Acura Grand Prix of Long Beach
     url: https://www.indycar.com/Schedule/2027/Long-Beach
     location: Streets of Long Beach, United States
     round: 5
@@ -370,7 +370,7 @@ events:
         type: testing
         date: '2027-05-05'
         status: CONFIRMED
-  - name: Indianapolis Road Course
+  - name: Sonsio Grand Prix
     url: https://www.indycar.com/Schedule/2027/Indianapolis
     location: Indianapolis Motor Speedway Road Course, United States
     round: 7
@@ -412,7 +412,7 @@ events:
         duration: 360m
         status: CONFIRMED
         note: Round 8 of 18. Fox, FOX One. Coverage opens with an extended prerace show at 10am ET.
-  - name: Detroit Grand Prix
+  - name: Chevrolet Detroit Grand Prix
     url: https://www.indycar.com/Schedule/2027/Detroit
     location: Streets of Detroit, United States
     round: 9
@@ -422,7 +422,7 @@ events:
         start: '2027-06-06T16:30:00+00:00'
         status: CONFIRMED
         note: Round 9 of 18. Fox, FOX One
-  - name: World Wide Technology Raceway
+  - name: Bommarito Automotive Group 500
     url: https://www.indycar.com/Schedule/2027/WWTR
     location: World Wide Technology Raceway, United States
     round: 10
@@ -433,7 +433,7 @@ events:
         duration: 150m
         status: CONFIRMED
         note: Round 10 of 18. Fox, FOX One
-  - name: Road America
+  - name: XPEL Grand Prix at Road America
     url: https://www.indycar.com/Schedule/2027/Road-America
     location: Road America, United States
     round: 11
@@ -443,7 +443,7 @@ events:
         start: '2027-06-27T18:00:00+00:00'
         status: CONFIRMED
         note: Round 11 of 18. Fox, FOX One
-  - name: Mid-Ohio
+  - name: Honda Indy 200 at Mid-Ohio
     url: https://www.indycar.com/Schedule/2027/Mid-Ohio
     location: Mid-Ohio Sports Car Course, United States
     round: 12
@@ -464,7 +464,7 @@ events:
         duration: 180m
         status: CONFIRMED
         note: Round 13 of 18. Fox, FOX One. Coverage opens with an hourlong prerace show.
-  - name: Grand Prix of Portland
+  - name: OnlyBulls Grand Prix of Portland
     url: https://www.indycar.com/Schedule/2027/Portland
     location: Portland International Raceway, United States
     round: 14
@@ -475,7 +475,7 @@ events:
         duration: 150m
         status: CONFIRMED
         note: Round 14 of 18. Fox, FOX One
-  - name: Markham
+  - name: Ontario Honda Dealers Indy at Markham
     url: https://www.indycar.com/Schedule/2027/Markham
     location: Streets of Markham, Canada
     round: 15
@@ -506,7 +506,7 @@ events:
         status: CONFIRMED
         note: Round 17 of 18. Fox, FOX One
         round: 17
-  - name: Grand Prix of Monterey
+  - name: INDYCAR Grand Prix of Monterey
     url: https://www.indycar.com/Schedule/2027/Laguna-Seca
     location: WeatherTech Raceway Laguna Seca, United States
     round: 18
