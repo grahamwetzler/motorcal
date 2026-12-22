@@ -207,6 +207,8 @@ events:
   # https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/
   # Roar: six WeatherTech test sessions per IMSA's provisional schedule (2026-11-18):
   # Sat 09:55/14:40/18:15, Sun 10:20/14:30/15:30 ET.
+  # Broadcast start times for rounds 2-11 per NBC Sports' 2027 IMSA coverage announcement (2026-12-03):
+  # https://www.nbcsports.com/pressbox/press-releases/nbc-sports-to-present-comprehensive-2027-imsa-coverage-across-nbc-peacock-and-nbcsn
   - name: Roar Before the Rolex 24
     url: https://daytonainternationalspeedway.com/events/roar-before-the-rolex-24/
     location: Daytona International Speedway, United States
@@ -280,9 +282,10 @@ events:
         note: First 15 minutes are for Bronze drivers only.
       - uid: imsa-2027-daytona-race
         type: race
-        start: '2027-01-30T18:40:00+00:00'
+        start: '2027-01-30T18:30:00+00:00'
         duration: 24h
         status: CONFIRMED
+        note: Broadcast start; green flag start+10m. NBC, Peacock, NBCSN simulcast. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Mobil 1 Twelve Hours of Sebring
     url: https://www.imsa.com/events/2027-sebring-international-raceway?series=weathertech&tab=schedule
     location: Sebring International Raceway, United States
@@ -290,10 +293,10 @@ events:
     sessions:
       - uid: imsa-2027-sebring-race
         type: race
-        date: '2027-03-20'
-        tbc: true
+        start: '2027-03-20T14:00:00+00:00'
         duration: 12h
         status: CONFIRMED
+        note: Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Acura Grand Prix of Long Beach
     url: https://www.imsa.com/events/2027-long-beach-street-circuit?series=weathertech&tab=schedule
     location: Long Beach Street Circuit, United States
@@ -305,6 +308,7 @@ events:
         tbc: true
         duration: 100m
         status: CONFIRMED
+        note: Live on Peacock, start time TBD. NBC airs an encore presentation Sun Apr 18 at 12pm ET. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: WeatherTech Raceway Laguna Seca
     url: https://www.imsa.com/events/2027-weathertech-raceway-laguna-seca?series=weathertech&tab=schedule
     location: WeatherTech Raceway Laguna Seca, United States
@@ -312,9 +316,10 @@ events:
     sessions:
       - uid: imsa-2027-laguna-seca-race
         type: race
-        date: '2027-05-02'
-        tbc: true
+        start: '2027-05-02T19:00:00+00:00'
+        duration: 160m
         status: CONFIRMED
+        note: NBC, Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Chevrolet Detroit Sports Car Classic
     url: https://www.imsa.com/events/2027-detroit-street-circuit?series=weathertech&tab=schedule
     location: Detroit Street Circuit, United States
@@ -322,10 +327,10 @@ events:
     sessions:
       - uid: imsa-2027-detroit-race
         type: race
-        date: '2027-06-05'
-        tbc: true
+        start: '2027-06-05T20:00:00+00:00'
         duration: 100m
         status: CONFIRMED
+        note: Per Detroit Grand Prix's official 2027 Fast Facts page (broadcast slot 4pm ET).
   - name: Sahlen's Six Hours of The Glen
     url: https://www.imsa.com/events/2027-watkins-glen-international?series=weathertech&tab=schedule
     location: Watkins Glen International, United States
@@ -333,10 +338,10 @@ events:
     sessions:
       - uid: imsa-2027-watkins-glen-race
         type: race
-        date: '2027-06-27'
-        tbc: true
+        start: '2027-06-27T16:00:00+00:00'
         duration: 6h
         status: CONFIRMED
+        note: Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Chevrolet Grand Prix
     url: https://www.imsa.com/events/2027-canadian-tire-motorsport-park?series=weathertech&tab=schedule
     location: Canadian Tire Motorsport Park, Canada
@@ -344,9 +349,10 @@ events:
     sessions:
       - uid: imsa-2027-ctmp-race
         type: race
-        date: '2027-07-11'
-        tbc: true
+        start: '2027-07-11T18:00:00+00:00'
+        duration: 160m
         status: CONFIRMED
+        note: Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Motul SportsCar Endurance Grand Prix
     url: https://www.imsa.com/events/2027-road-america?series=weathertech&tab=schedule
     location: Road America, United States
@@ -354,10 +360,10 @@ events:
     sessions:
       - uid: imsa-2027-road-america-race
         type: race
-        date: '2027-08-08'
-        tbc: true
+        start: '2027-08-08T20:00:00+00:00'
         duration: 6h
         status: CONFIRMED
+        note: NBC, Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Michelin GT Challenge at VIR
     url: https://www.imsa.com/events/2027-virginia-international-raceway?series=weathertech&tab=schedule
     location: Virginia International Raceway, United States
@@ -365,9 +371,10 @@ events:
     sessions:
       - uid: imsa-2027-vir-race
         type: race
-        date: '2027-08-22'
-        tbc: true
+        start: '2027-08-22T16:00:00+00:00'
+        duration: 160m
         status: CONFIRMED
+        note: Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: TireRack.com Battle on The Bricks
     url: https://www.imsa.com/events/2027-indianapolis-motor-speedway?series=weathertech&tab=schedule
     location: Indianapolis Motor Speedway, United States
@@ -375,9 +382,10 @@ events:
     sessions:
       - uid: imsa-2027-indianapolis-race
         type: race
-        date: '2027-09-19'
-        tbc: true
+        start: '2027-09-19T17:00:00+00:00'
+        duration: 160m
         status: CONFIRMED
+        note: NBC, Peacock. Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
   - name: Motul Petit Le Mans
     url: https://www.imsa.com/events/2027-michelin-raceway-road-atlanta?series=weathertech&tab=schedule
     location: Michelin Raceway Road Atlanta, United States
@@ -385,7 +393,7 @@ events:
     sessions:
       - uid: imsa-2027-road-atlanta-race
         type: race
-        date: '2027-10-09'
-        tbc: true
+        start: '2027-10-09T16:00:00+00:00'
         duration: 10h
         status: CONFIRMED
+        note: Peacock flag-to-flag from noon ET; NBC joins at 3pm ET. Round 11 of 11 (season finale). Per NBC Sports' Dec 3, 2026 2027 IMSA coverage announcement.
