@@ -205,14 +205,25 @@ events:
         note: Green flag start+10m per Sportscar365/RacingSportsCars.com. NBC noon-3pm ET, then NBCSN. Round 11 of 11 (season finale).
   # 2027 WeatherTech championship race dates and Daytona race-week sessions.
   # https://www.imsa.com/competitors/2027-imsa-weathertech-sportscar-championship-event-information/
-  # Roar: six WeatherTech test sessions per IMSA's provisional schedule (2026-11-18):
-  # Sat 09:55/14:40/18:15, Sun 10:20/14:30/15:30 ET.
+  # Roar: IMSA/Daytona International Speedway confirmed a 3-day Roar, Fri-Sun Jan 22-24, 2027
+  # (imsa.com news 2026-01-13; au.motorsport.com 2026-03-19), mandatory for WeatherTech entrants.
+  # Friday's session times are not yet published (IMSA's detailed schedule update PDF is not
+  # publicly accessible as of 2026-12-25); Saturday/Sunday times below are six WeatherTech test
+  # sessions per IMSA's provisional schedule (2026-11-18): Sat 09:55/14:40/18:15, Sun
+  # 10:20/14:30/15:30 ET.
   # Broadcast start times for rounds 2-11 per NBC Sports' 2027 IMSA coverage announcement (2026-12-03):
   # https://www.nbcsports.com/pressbox/press-releases/nbc-sports-to-present-comprehensive-2027-imsa-coverage-across-nbc-peacock-and-nbcsn
   - name: Roar Before the Rolex 24
     url: https://daytonainternationalspeedway.com/events/roar-before-the-rolex-24/
     location: Daytona International Speedway, United States
     sessions:
+      - uid: imsa-2027-roar-before-the-rolex-24-friday
+        label: Friday Sessions
+        type: testing
+        date: '2027-01-22'
+        tbc: true
+        status: CONFIRMED
+        note: IMSA/Daytona confirmed the Roar runs Fri-Sun, Jan 22-24, 2027; Friday session times not yet published.
       - uid: imsa-2027-roar-before-the-rolex-24-session-1
         label: Session 1
         type: testing
