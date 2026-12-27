@@ -357,18 +357,19 @@ events:
         status: CONFIRMED
         note: Round 6 of 18. Fox, FOX One
   - name: Indianapolis 500 Open Test
-    url: https://www.indycar.com/news/2026/08/08-12-early-2027-sked
+    url: https://www.indycar.com/Global/News/2026/11/11-24-Kansas-2027
     location: Indianapolis Motor Speedway, United States
     sessions:
       - uid: indycar-2027-indianapolis-500-open-test-day-1
         label: Day 1
         type: testing
-        date: '2027-05-04'
+        date: '2027-04-29'
         status: CONFIRMED
+        note: Rescheduled from Tue-Wed May 4-5 to Thu-Fri Apr 29-30 to make room for the new Kansas Speedway race, per IndyCar's Nov 24, 2026 announcement.
       - uid: indycar-2027-indianapolis-500-open-test-day-2
         label: Day 2
         type: testing
-        date: '2027-05-05'
+        date: '2027-04-30'
         status: CONFIRMED
   - name: Sonsio Grand Prix
     url: https://www.indycar.com/Schedule/2027/Indianapolis
